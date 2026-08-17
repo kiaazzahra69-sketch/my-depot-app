@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEPOT DOMAIN & BACKLINK — Solusi SEO Terpercaya</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://i.ibb.co.com/Pz1sBm3m/Depot-Domain-Backlink.png">
+    <link rel="apple-touch-icon" href="https://i.ibb.co.com/Pz1sBm3m/Depot-Domain-Backlink.png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        :root {
+            --bg-body: #090d16;
+            --bg-card: rgba(18, 24, 38, 0.75);
+            --bg-card-hover: rgba(26, 34, 52, 0.9);
+            --border: rgba(255, 255, 255, 0.08);
+            --border-focus: rgba(99, 102, 241, 0.5);
+            
+            --primary: #6366f1;
+            --primary-hover: #4f46e5;
+            --primary-glow: rgba(99, 102, 241, 0.25);
+            
+            --shell-color: #f59e0b;
+            --shell-bg: rgba(245, 158, 11, 0.12);
+            --cpanel-color: #38bdf8;
+            --cpanel-bg: rgba(56, 189, 248, 0.12);
+            --success: #10b981;
+            --success-bg: rgba(16, 185, 129, 0.12);
+            --danger: #f43f5e;
+            --danger-bg: rgba(244, 63, 94, 0.12);
+            --warning: #fbbf24;
+            --warning-bg: rgba(251, 191, 36, 0.12);
+            
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --text-dim: #64748b;
+            --radius-lg: clamp(12px, 1.5vw, 18px);
+            --radius-md: clamp(8px, 1vw, 12px);
+            --radius-sm: 6px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-body);
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.12) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(56, 189, 248, 0.08) 0px, transparent 50%);
+            background-attachment: fixed;
+            color: var(--text-main);
+            padding: clamp(16px, 3vw, 36px) clamp(12px, 2.5vw, 24px) clamp(30px, 5vw, 60px) clamp(12px, 2.5vw, 24px);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: clamp(16px, 2vw, 22px);
+            padding-bottom: clamp(14px, 2vw, 20px);
+            border-bottom: 1px solid var(--border);
+            position: relative;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: clamp(10px, 1.5vw, 16px);
+            flex: 1;
+        }
+
+        .brand-logo-img {
+            width: clamp(42px, 5vw, 54px);
+            height: clamp(42px, 5vw, 54px);
+            border-radius: clamp(10px, 1.2vw, 14px);
+            object-fit: cover;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 0 20px var(--primary-glow);
+            flex-shrink: 0;
+        }
+
+        .brand-title h1 {
+            font-size: clamp(15px, 2vw, 22px);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+        }
+
+        .brand-title p {
+            font-size: clamp(10px, 1.1vw, 13px);
+            color: var(--text-muted);
+            margin-top: 3px;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 8px 16px;
+            font-size: 13px;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            border: 1px solid transparent;
+            transition: all 0.2s;
+            color: #fff;
+            text-decoration: none;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .btn-glass {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: var(--border);
+            color: var(--text-muted);
+        }
+
+        .btn-glass:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+        }
+
+        .welcome-ticker-bar {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            margin-bottom: clamp(16px, 2vw, 22px);
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+            border-left: 4px solid var(--primary);
+        }
+
+        .ticker-badge {
+            background: linear-gradient(135deg, var(--primary), #a855f7);
+            color: #fff;
+            padding: clamp(8px, 1vw, 10px) clamp(12px, 1.5vw, 18px);
+            font-size: clamp(11px, 1vw, 12.5px);
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+            flex-shrink: 0;
+            box-shadow: 2px 0 10px rgba(0,0,0,0.3);
+            z-index: 2;
+        }
+
+        .ticker-content-track {
+            flex: 1;
+            overflow: hidden;
+            position: relative;
+            white-space: nowrap;
+            padding: 8px 0;
+            mask-image: linear-gradient(90deg, transparent, black 4%, black 96%, transparent);
+            -webkit-mask-image: linear-gradient(90deg, transparent, black 4%, black 96%, transparent);
+        }
+
+        .ticker-text {
+            display: inline-block;
+            white-space: nowrap;
+            animation: marquee 30s linear infinite;
+            font-size: clamp(12px, 1.1vw, 13.5px);
+            color: var(--text-main);
+            font-weight: 500;
+        }
+
+        .ticker-content-track:hover .ticker-text {
+            animation-play-state: paused;
+        }
+
+        .ticker-highlight {
+            color: var(--warning);
+            font-weight: 700;
+        }
+
+        .ticker-divider {
+            display: inline-block;
+            margin: 0 16px;
+            color: var(--primary);
+            font-size: 11px;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        .hero-banner {
+            width: 100%;
+            margin-bottom: clamp(20px, 3vw, 32px);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid var(--border);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            background: #000;
+        }
+
+        .hero-banner img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(clamp(160px, 18vw, 220px), 1fr));
+            gap: clamp(12px, 1.5vw, 18px);
+            margin-bottom: clamp(20px, 3vw, 32px);
+        }
+
+        .stat-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border);
+            padding: clamp(14px, 1.8vw, 20px);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .stat-info .label {
+            font-size: clamp(10px, 1vw, 12px);
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .stat-info .value {
+            font-size: clamp(20px, 2.3vw, 26px);
+            font-weight: 700;
+            margin-top: 4px;
+        }
+
+        .stat-badge-icon {
+            width: clamp(36px, 4vw, 44px);
+            height: clamp(36px, 4vw, 44px);
+            border-radius: clamp(8px, 1vw, 12px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: clamp(14px, 1.5vw, 18px);
+            flex-shrink: 0;
+        }
+
+        .controls-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border);
+            padding: clamp(14px, 1.8vw, 20px);
+            border-radius: var(--radius-lg);
+            margin-bottom: clamp(18px, 2.5vw, 26px);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .filter-left {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            flex: 1;
+            min-width: min(100%, 300px);
+        }
+
+        .search-box {
+            position: relative;
+            flex: 1 1 200px;
+            min-width: 160px;
+        }
+
+        .search-box i {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-dim);
+            font-size: 13px;
+        }
+
+        .search-box input {
+            width: 100%;
+            background: rgba(10, 15, 26, 0.7);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 10px 14px 10px 38px;
+            color: #fff;
+            font-size: clamp(12px, 1vw, 13.5px);
+            outline: none;
+            transition: 0.2s;
+        }
+
+        .search-box input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px var(--primary-glow);
+        }
+
+        select {
+            flex: 1 1 auto;
+            background: rgba(10, 15, 26, 0.7);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 10px 14px;
+            color: #fff;
+            font-size: clamp(12px, 1vw, 13.5px);
+            outline: none;
+            cursor: pointer;
+            min-width: 120px;
+        }
+
+        .view-toggle {
+            display: flex;
+            background: rgba(10, 15, 26, 0.6);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 3px;
+            gap: 3px;
+            flex-shrink: 0;
+        }
+
+        .view-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-dim);
+            padding: 6px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 13px;
+            transition: 0.2s;
+        }
+
+        .view-btn.active {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(clamp(260px, 30vw, 360px), 1fr));
+            gap: clamp(14px, 2vw, 20px);
+        }
+
+        .item-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: clamp(16px, 2vw, 20px);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s, border-color 0.2s;
+            position: relative;
+            overflow: hidden;
+            word-wrap: break-word;
+        }
+
+        .item-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(255, 255, 255, 0.18);
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        .badge-group {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+
+        .item-domain {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: clamp(12.5px, 1.2vw, 14px);
+            font-weight: 600;
+            color: #fff;
+            word-break: break-all;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .item-domain a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.15s;
+        }
+
+        .item-domain a:hover {
+            color: var(--cpanel-color);
+            text-decoration: underline;
+        }
+
+        .item-catatan {
+            font-size: clamp(11.5px, 1vw, 13px);
+            color: var(--text-muted);
+            background: rgba(10, 15, 26, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: var(--radius-sm);
+            padding: 10px 12px;
+            margin-bottom: 14px;
+            min-height: 44px;
+            line-height: 1.5;
+            white-space: pre-wrap;
+            word-break: break-word;
+        }
+
+        .item-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid var(--border);
+            padding-top: 12px;
+            font-size: clamp(11px, 1vw, 12px);
+            color: var(--text-dim);
+            gap: 8px;
+        }
+
+        .copy-btn {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border);
+            color: var(--text-muted);
+            border-radius: var(--radius-sm);
+            padding: 4px 10px;
+            font-size: 11px;
+            cursor: pointer;
+            transition: 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            flex-shrink: 0;
+        }
+
+        .copy-btn:hover {
+            background: rgba(255, 255, 255, 0.15);
+            color: #fff;
+        }
+
+        .table-view-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: clamp(10px, 1.5vw, 16px);
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        table {
+            width: 100%;
+            min-width: 620px;
+            border-collapse: collapse;
+            font-size: clamp(12px, 1vw, 13px);
+            text-align: left;
+        }
+
+        thead th {
+            background: rgba(255, 255, 255, 0.02);
+            padding: 12px 14px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            border-bottom: 1px solid var(--border);
+            white-space: nowrap;
+        }
+
+        tbody tr {
+            border-bottom: 1px solid var(--border);
+            transition: background 0.15s;
+        }
+
+        tbody tr:last-child {
+            border-bottom: none;
+        }
+
+        tbody tr:hover {
+            background-color: rgba(255, 255, 255, 0.025);
+        }
+
+        td {
+            padding: 12px 14px;
+            vertical-align: middle;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 4px 9px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            white-space: nowrap;
+        }
+
+        .badge-shell { background: var(--shell-bg); color: var(--shell-color); }
+        .badge-cpanel { background: var(--cpanel-bg); color: var(--cpanel-color); }
+        .badge-umum { background: rgba(148, 163, 184, 0.12); color: var(--text-muted); }
+
+        .badge-ready { background: var(--success-bg); color: var(--success); }
+        .badge-booking { background: var(--warning-bg); color: var(--warning); }
+        .badge-soldout { background: var(--danger-bg); color: var(--danger); }
+
+        .empty-state {
+            text-align: center;
+            padding: clamp(40px, 6vw, 60px) 20px;
+            color: var(--text-dim);
+            background: var(--bg-card);
+            border: 1px dashed var(--border);
+            border-radius: var(--radius-lg);
+            grid-column: 1 / -1;
+        }
+
+        .empty-state i {
+            font-size: clamp(32px, 4vw, 42px);
+            margin-bottom: 12px;
+            display: block;
+            color: var(--text-muted);
+        }
+
+        .about-section {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: clamp(20px, 3.5vw, 32px);
+            margin-top: clamp(28px, 4vw, 40px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--primary), var(--cpanel-color));
+        }
+
+        .about-header {
+            margin-bottom: clamp(16px, 2.5vw, 24px);
+        }
+
+        .about-header h2 {
+            font-size: clamp(16px, 2vw, 20px);
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .about-header p {
+            font-size: clamp(12.5px, 1.1vw, 14px);
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        .about-content-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: clamp(18px, 3vw, 28px);
+            align-items: center;
+        }
+
+        .features-list {
+            display: flex;
+            flex-direction: column;
+            gap: clamp(10px, 1.5vw, 14px);
+        }
+
+        .feature-item {
+            background: rgba(10, 15, 26, 0.5);
+            border: 1px solid var(--border);
+            padding: clamp(10px, 1.5vw, 14px) clamp(12px, 1.8vw, 16px);
+            border-radius: var(--radius-md);
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+
+        .feature-icon {
+            font-size: clamp(14px, 1.3vw, 16px);
+            color: var(--warning);
+            margin-top: 2px;
+            flex-shrink: 0;
+        }
+
+        .feature-text strong {
+            color: #fff;
+            font-size: clamp(12.5px, 1.1vw, 13.5px);
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .feature-text p {
+            color: var(--text-muted);
+            font-size: clamp(11.5px, 1vw, 12.5px);
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        .about-image-card {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            border: 1px solid var(--border);
+            background: #000;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+        }
+
+        .about-image-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .about-image-card:hover img {
+            transform: scale(1.02);
+        }
+
+        .about-footer-note {
+            margin-top: clamp(14px, 2vw, 20px);
+            padding-top: clamp(12px, 1.5vw, 16px);
+            border-top: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: clamp(11.5px, 1.1vw, 13px);
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        footer {
+            margin-top: clamp(30px, 5vw, 50px);
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: clamp(24px, 3.5vw, 40px) clamp(16px, 2.5vw, 30px) clamp(16px, 2.5vw, 24px) clamp(16px, 2.5vw, 30px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: clamp(20px, 3vw, 36px);
+            margin-bottom: clamp(20px, 3vw, 36px);
+        }
+
+        .footer-brand h3 {
+            font-size: clamp(15px, 1.5vw, 18px);
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-brand p {
+            font-size: clamp(12px, 1vw, 13px);
+            color: var(--text-muted);
+            line-height: 1.6;
+            max-width: 420px;
+        }
+
+        .footer-col h4 {
+            font-size: clamp(12px, 1vw, 13px);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: #fff;
+            margin-bottom: 14px;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .footer-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: clamp(12px, 1vw, 13px);
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-links a:hover {
+            color: var(--cpanel-color);
+            transform: translateX(4px);
+        }
+
+        .system-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(16, 185, 129, 0.08);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            color: var(--success);
+            font-weight: 600;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--success);
+            border-radius: 50%;
+            box-shadow: 0 0 8px var(--success);
+            animation: pulseDot 2s infinite;
+        }
+
+        @keyframes pulseDot {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(0.85); }
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--border);
+            padding-top: 20px;
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .blinking-copyright {
+            grid-column: 2;
+            text-align: center;
+            font-size: clamp(12px, 1.2vw, 15px);
+            font-weight: 700;
+            color: var(--text-main);
+            letter-spacing: 0.3px;
+            animation: blinker 1.8s ease-in-out infinite;
+        }
+
+        .footer-socials {
+            grid-column: 3;
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        @keyframes blinker {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+
+        .social-icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: all 0.2s;
+            font-size: 13px;
+        }
+
+        .social-icon:hover {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        #toast-container {
+            position: fixed;
+            bottom: clamp(14px, 2vw, 24px);
+            right: clamp(14px, 2vw, 24px);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 1000;
+            max-width: calc(100vw - 32px);
+        }
+
+        .toast {
+            background: #1e293b;
+            color: #fff;
+            padding: 12px 18px;
+            border-radius: var(--radius-md);
+            font-size: 13px;
+            border-left: 4px solid var(--primary);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            animation: slideIn 0.2s ease-out;
+        }
+
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        @media (max-width: 992px) {
+            .about-content-grid {
+                grid-template-columns: 1fr;
+            }
+            .about-image-card {
+                max-width: 580px;
+                margin: 0 auto;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .footer-brand {
+                grid-column: 1 / -1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            header {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: flex-start;
+                gap: 12px;
+            }
+            .brand {
+                padding-right: 8px;
+            }
+            .header-actions {
+                position: absolute;
+                top: 0;
+                right: 0;
+            }
+            .header-actions .btn {
+                padding: 6px 12px;
+                font-size: 12px;
+            }
+            .footer-bottom {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                gap: 14px;
+            }
+            .blinking-copyright {
+                grid-column: auto;
+            }
+            .footer-socials {
+                grid-column: auto;
+                justify-content: center;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding-top: 4px;
+                min-height: 52px;
+            }
+            .brand-title {
+                padding-right: 90px;
+            }
+            .controls-card {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .filter-left {
+                flex-direction: column;
+                width: 100%;
+            }
+            .search-box, select {
+                width: 100%;
+            }
+            .view-toggle {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="brand">
+            <img src="https://i.ibb.co.com/Pz1sBm3m/Depot-Domain-Backlink.png" alt="Logo Depot Domain" class="brand-logo-img">
+            <div class="brand-title">
+                <h1>DEPOT DOMAIN & BACKLINK</h1>
+                <p>MENYEDIAKAN PERLENGKAPAN TEMPUR MARKETING 303</p>
+            </div>
+        </div>
+        <div class="header-actions">
+            <button class="btn btn-glass" onclick="refreshData()"><i class="fa-solid fa-arrows-rotate"></i> REFRESH</button>
+        </div>
+    </header>
+
+    <div class="welcome-ticker-bar">
+        <div class="ticker-badge">
+            <i class="fa-solid fa-bullhorn"></i> PENGUMUMAN
+        </div>
+        <div class="ticker-content-track">
+            <div class="ticker-text" id="site-ticker-text">
+                Selamat Datang di <span class="ticker-highlight">DEPOT DOMAIN & BACKLINK</span> — Pusat Penyedia Aset Digital & Amunisi Optimasi SEO Terlengkap, Aman, dan Berkualitas Tinggi untuk Dominasi Mesin Pencari!
+                <span class="ticker-divider"><i class="fa-solid fa-circle"></i></span>
+                Update Berkala: Database Shell Backdoors & cPanel Nodes Aktif & Terverifikasi
+                <span class="ticker-divider"><i class="fa-solid fa-circle"></i></span>
+                Fast Response & Dedicated Support Siap Membantu Kebutuhan Pertumbuhan Trafik Website Anda!
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-banner">
+        <img id="site-banner-img" src="https://i.ibb.co.com/H9SZKPz/DEPOT-DOMAIN.jpg" alt="Depot Domain & Backlink Banner">
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-info">
+                <div class="label">Total Terdaftar</div>
+                <div class="value" id="stat-total">0</div>
+            </div>
+            <div class="stat-badge-icon" style="background: rgba(99, 102, 241, 0.12); color: var(--primary);">
+                <i class="fa-solid fa-database"></i>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-info">
+                <div class="label">Shell Backdoors</div>
+                <div class="value" id="stat-shell" style="color: var(--shell-color);">0</div>
+            </div>
+            <div class="stat-badge-icon" style="background: var(--shell-bg); color: var(--shell-color);">
+                <i class="fa-solid fa-terminal"></i>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-info">
+                <div class="label">cPanel Nodes</div>
+                <div class="value" id="stat-cpanel" style="color: var(--cpanel-color);">0</div>
+            </div>
+            <div class="stat-badge-icon" style="background: var(--cpanel-bg); color: var(--cpanel-color);">
+                <i class="fa-brands fa-cpanel"></i>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-info">
+                <div class="label">Status Ready</div>
+                <div class="value" id="stat-aktif" style="color: var(--success);">0</div>
+            </div>
+            <div class="stat-badge-icon" style="background: var(--success-bg); color: var(--success);">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-info">
+                <div class="label">Sold Out</div>
+                <div class="value" id="stat-soldout" style="color: var(--danger);">0</div>
+            </div>
+            <div class="stat-badge-icon" style="background: var(--danger-bg); color: var(--danger);">
+                <i class="fa-solid fa-circle-xmark"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="controls-card">
+        <div class="filter-left">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="search-input" placeholder="Cari domain, catatan, atau kategori..." oninput="handleSearch()">
+            </div>
+            <select id="filter-kategori" onchange="handleFilter()">
+                <option value="SEMUA">Semua Kategori</option>
+                <option value="SHELL">SHELL ONLY</option>
+                <option value="CPANEL">CPANEL ONLY</option>
+                <option value="UMUM">UMUM</option>
+            </select>
+            <select id="filter-status" onchange="handleFilter()">
+                <option value="SEMUA">Semua Status</option>
+                <option value="Ready">Ready</option>
+                <option value="Booking">Booking</option>
+                <option value="Sold Out">Sold Out</option>
+            </select>
+        </div>
+        <div class="view-toggle">
+            <button class="view-btn active" id="btn-grid" onclick="setViewMode('grid')" title="Grid Card View"><i class="fa-solid fa-grip"></i></button>
+            <button class="view-btn" id="btn-table" onclick="setViewMode('table')" title="Table List View"><i class="fa-solid fa-table-list"></i></button>
+        </div>
+    </div>
+
+    <div id="content-container"></div>
+
+    <div class="about-section">
+        <div class="about-header">
+            <h2><i class="fa-solid fa-crown" style="color: var(--warning);"></i> Fondasi Utama Dominasi Mesin Pencari Bisnis Anda</h2>
+            <p>
+                Di dunia digital, memiliki website saja tidak cukup. <strong>Depot Domain & Backlink</strong> hadir sebagai pusat penyedia aset digital strategis yang dirancang untuk melesatkan performa website Anda ke peringkat teratas Google secara aman, efektif, dan terukur.
+            </p>
+        </div>
+
+        <div class="about-content-grid">
+            <div class="features-list">
+                <div class="feature-item">
+                    <i class="fa-solid fa-warehouse feature-icon"></i>
+                    <div class="feature-text">
+                        <strong>Depot (Pusat & Gudang Solusi)</strong>
+                        <p>One-stop solution terpercaya yang menyediakan seluruh kebutuhan amunisi optimasi website, mulai dari pemilihan aset awal hingga strategi ranking tingkat lanjut.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <i class="fa-solid fa-shield-halved feature-icon"></i>
+                    <div class="feature-text">
+                        <strong>Domain Premium (Fondasi Otoritas)</strong>
+                        <p>Domain berkualitas tinggi dengan rekam jejak bersih, metrik kuat, dan otoritas tinggi yang memberi akselerasi instan pada indeks dan kepercayaan mesin pencari.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <i class="fa-solid fa-link feature-icon"></i>
+                    <div class="feature-text">
+                        <strong>Backlink Berkualitas (Pendorong Ranking)</strong>
+                        <p>Jaringan backlink kontekstual berdaya dorong tinggi untuk memperkuat reputasi domain, meningkatkan Domain Authority, dan mendominasi kata kunci kompetitif.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <i class="fa-solid fa-chart-line feature-icon"></i>
+                    <div class="feature-text">
+                        <strong>Solusi SEO Terpercaya (Data-Driven)</strong>
+                        <p>Strategi berbasis data yang aman dari penalti algoritma, memastikan pertumbuhan trafik organik dan konversi bisnis berkelanjutan.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-image-card">
+                <img src="https://i.ibb.co.com/Pz1sBm3m/Depot-Domain-Backlink.png" alt="Ekosistem Layanan SEO Depot Domain">
+            </div>
+        </div>
+
+        <div class="about-footer-note">
+            <i class="fa-solid fa-bell"></i>
+            <span>Jadikan Depot Domain & Backlink mitra strategis untuk membangun dominasi digital bisnis Anda hari ini!</span>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3><i class="fa-solid fa-server" style="color: var(--primary);"></i> DEPOT DOMAIN & BACKLINK</h3>
+                <p>Ekosistem penyedia aset SEO, direktori host, dan infrastruktur backlink berkualitas tinggi untuk mendongkrak visibilitas website di mesin pencari.</p>
+                <div style="margin-top: 16px;">
+                    <div class="system-status">
+                        <span class="status-dot"></span>
+                        Sistem & Database Operasional
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navigasi Pintas</h4>
+                <ul class="footer-links">
+                    <li><a href="javascript:void(0)" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"><i class="fa-solid fa-angle-right"></i> Kembali ke Atas</a></li>
+                    <li><a href="javascript:void(0)" onclick="document.getElementById('filter-kategori').value='SHELL'; handleFilter();"><i class="fa-solid fa-angle-right"></i> Shell Directory</a></li>
+                    <li><a href="javascript:void(0)" onclick="document.getElementById('filter-kategori').value='CPANEL'; handleFilter();"><i class="fa-solid fa-angle-right"></i> cPanel Nodes</a></li>
+                    <li><a href="javascript:void(0)" onclick="refreshData()"><i class="fa-solid fa-angle-right"></i> Sinkronisasi Data</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>TENTANG KAMI</h4>
+                <ul class="footer-links">
+                    <li><a href="javascript:void(0)"><i class="fa-solid fa-shield-halved" style="color: var(--success);"></i> AMAN</a></li>
+                    <li><a href="javascript:void(0)"><i class="fa-solid fa-award" style="color: var(--warning);"></i> TERPERCAYA</a></li>
+                    <li><a href="javascript:void(0)"><i class="fa-solid fa-headset" style="color: var(--cpanel-color);"></i> 24/7 SUPPORT</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div></div>
+            <div class="blinking-copyright">
+                &copy; 2026 <strong>DEPOT DOMAIN &amp; BACKLINK</strong>. All rights reserved.
+            </div>
+            <div class="footer-socials">
+                <a href="#" id="footer-social-telegram" target="_blank" rel="noopener noreferrer" class="social-icon" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#" id="footer-social-whatsapp" target="_blank" rel="noopener noreferrer" class="social-icon" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#" id="footer-social-komunitas" target="_blank" rel="noopener noreferrer" class="social-icon" title="Grup Komunitas"><i class="fa-solid fa-users"></i></a>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<div id="toast-container"></div>
+
+<script>
+let dataList = [];
+let currentView = 'grid';
+
+window.addEventListener('DOMContentLoaded', () => {
+    loadCloudData();
+    // Auto-polling tiap 15 detik agar perubahan dari admin otomatis muncul
+    setInterval(loadCloudData, 15000);
+});
+
+async function loadCloudData() {
+    try {
+        const res = await fetch('/api/data');
+        if (!res.ok) throw new Error('Network error');
+        const json = await res.json();
+        
+        // 1. Terapkan Settings
+        if (json.settings) {
+            const settings = json.settings;
+            if (settings.bannerUrl) {
+                const img = document.getElementById('site-banner-img');
+                if (img) img.src = settings.bannerUrl;
+            }
+            if (settings.tickerText) {
+                const ticker = document.getElementById('site-ticker-text');
+                if (ticker) ticker.innerHTML = escapeHTML(settings.tickerText);
+            }
+            if (settings.telegramUrl) {
+                const el = document.getElementById('footer-social-telegram');
+                if (el) el.href = settings.telegramUrl;
+            }
+            if (settings.whatsappUrl) {
+                const el = document.getElementById('footer-social-whatsapp');
+                if (el) el.href = settings.whatsappUrl;
+            }
+            if (settings.komunitasUrl) {
+                const el = document.getElementById('footer-social-komunitas');
+                if (el) el.href = settings.komunitasUrl;
+            }
+        }
+
+        // 2. Terapkan Data List
+        dataList = Array.isArray(json.dataList) ? json.dataList : [];
+        updateStats();
+        renderContent();
+    } catch (e) {
+        console.error('Fetch cloud data error:', e);
+    }
+}
+
+function refreshData() {
+    loadCloudData().then(() => {
+        notify('Data berhasil disinkronkan');
+    });
+}
+
+function updateStats() {
+    document.getElementById('stat-total').innerText = dataList.length;
+    document.getElementById('stat-shell').innerText = dataList.filter(d => (d.kategori || '').toUpperCase() === 'SHELL').length;
+    document.getElementById('stat-cpanel').innerText = dataList.filter(d => (d.kategori || '').toUpperCase() === 'CPANEL').length;
+    
+    // Status Ready
+    document.getElementById('stat-aktif').innerText = dataList.filter(d => {
+        const st = (d.status || '').toLowerCase();
+        return st === 'ready' || st === 'aktif';
+    }).length;
+
+    // Status Sold Out
+    document.getElementById('stat-soldout').innerText = dataList.filter(d => {
+        const st = (d.status || '').toLowerCase().replace(/\s+/g, '');
+        return st === 'soldout' || st === 'arsip';
+    }).length;
+}
+
+function handleSearch() {
+    renderContent();
+}
+
+function handleFilter() {
+    renderContent();
+}
+
+function setViewMode(mode) {
+    currentView = mode;
+    document.getElementById('btn-grid').classList.toggle('active', mode === 'grid');
+    document.getElementById('btn-table').classList.toggle('active', mode === 'table');
+    renderContent();
+}
+
+function getFilteredData() {
+    const query = document.getElementById('search-input').value.toLowerCase().trim();
+    const cat = document.getElementById('filter-kategori').value.toUpperCase();
+    const stat = document.getElementById('filter-status').value.toLowerCase();
+
+    return dataList.filter(item => {
+        const matchesSearch = (item.nama || '').toLowerCase().includes(query) ||
+                              (item.catatan || '').toLowerCase().includes(query) ||
+                              (item.kategori || '').toLowerCase().includes(query);
+        const matchesCat = cat === 'SEMUA' || (item.kategori || '').toUpperCase() === cat;
+        
+        let itemStat = (item.status || 'Ready').toLowerCase();
+        if (itemStat === 'aktif') itemStat = 'ready';
+        if (itemStat === 'pending') itemStat = 'booking';
+        if (itemStat === 'arsip') itemStat = 'sold out';
+
+        const matchesStat = stat === 'semua' || itemStat === stat;
+
+        return matchesSearch && matchesCat && matchesStat;
+    });
+}
+
+function sanitizeUrl(rawUrl) {
+    const trimmed = (rawUrl || '').trim();
+    if (!trimmed) return '#';
+    if (/^https?:\/\//i.test(trimmed)) {
+        return trimmed;
+    }
+    return 'https://' + trimmed;
+}
+
+function getStatusBadgeClass(statusRaw) {
+    let s = (statusRaw || 'Ready').toLowerCase().trim();
+    if (s === 'aktif' || s === 'ready') return 'badge-ready';
+    if (s === 'pending' || s === 'booking') return 'badge-booking';
+    if (s === 'arsip' || s === 'sold out' || s === 'soldout') return 'badge-soldout';
+    return 'badge-umum';
+}
+
+function formatStatusText(statusRaw) {
+    let s = (statusRaw || 'Ready').toLowerCase().trim();
+    if (s === 'aktif' || s === 'ready') return 'Ready';
+    if (s === 'pending' || s === 'booking') return 'Booking';
+    if (s === 'arsip' || s === 'sold out' || s === 'soldout') return 'Sold Out';
+    return statusRaw;
+}
+
+function renderContent() {
+    const container = document.getElementById('content-container');
+    const items = getFilteredData();
+
+    if (items.length === 0) {
+        container.innerHTML = `
+            <div class="empty-state">
+                <i class="fa-regular fa-folder-open"></i>
+                <h3>Tidak Ada Data Ditemukan</h3>
+                <p style="margin-top:6px;">Silakan tambahkan data melalui Admin Panel atau ubah filter pencarian.</p>
+            </div>
+        `;
+        return;
+    }
+
+    if (currentView === 'grid') {
+        let html = '<div class="cards-grid">';
+        items.forEach(item => {
+            const rawNama = item.nama || '';
+            const safeHref = escapeHTML(sanitizeUrl(rawNama));
+            const cat = (item.kategori || 'Umum').toLowerCase();
+            const catClass = cat === 'shell' ? 'badge-shell' : (cat === 'cpanel' ? 'badge-cpanel' : 'badge-umum');
+            const catIcon = cat === 'shell' ? 'fa-terminal' : (cat === 'cpanel' ? 'fa-cubes' : 'fa-server');
+            
+            const statClass = getStatusBadgeClass(item.status);
+            const statusDisplay = formatStatusText(item.status);
+            const encodedName = encodeURIComponent(rawNama);
+
+            html += `
+                <div class="item-card">
+                    <div>
+                        <div class="item-header">
+                            <div class="badge-group">
+                                <span class="badge ${catClass}"><i class="fa-solid ${catIcon}"></i> ${escapeHTML(item.kategori || 'Umum')}</span>
+                                <span class="badge ${statClass}">${escapeHTML(statusDisplay)}</span>
+                            </div>
+                            <button class="copy-btn" onclick="copyToClipboard(decodeURIComponent('${encodedName}'))"><i class="fa-regular fa-copy"></i> Copy</button>
+                        </div>
+                        <div class="item-domain">
+                            <i class="fa-solid fa-link" style="color: var(--text-dim); font-size:12px;"></i>
+                            <a href="${safeHref}" target="_blank" rel="noopener noreferrer">${escapeHTML(rawNama)}</a>
+                        </div>
+                        <div class="item-catatan">${escapeHTML(item.catatan || 'Tidak ada catatan.')}</div>
+                    </div>
+                    <div class="item-footer">
+                        <span><i class="fa-regular fa-calendar"></i> ${escapeHTML(item.tanggal || '-')}</span>
+                        <a href="${safeHref}" target="_blank" rel="noopener noreferrer" style="color:var(--primary); text-decoration:none; font-weight:600;">Kunjungi <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            `;
+        });
+        html += '</div>';
+        container.innerHTML = html;
+    } else {
+        let html = `
+            <div class="table-view-card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 50px;">#</th>
+                            <th>Target Host / URL</th>
+                            <th>Kategori</th>
+                            <th>Status</th>
+                            <th>Catatan / Keterangan</th>
+                            <th>Tanggal</th>
+                            <th style="text-align: right;">Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+        `;
+
+        items.forEach((item, idx) => {
+            const rawNama = item.nama || '';
+            const safeHref = escapeHTML(sanitizeUrl(rawNama));
+            const cat = (item.kategori || 'Umum').toLowerCase();
+            const catClass = cat === 'shell' ? 'badge-shell' : (cat === 'cpanel' ? 'badge-cpanel' : 'badge-umum');
+            const catIcon = cat === 'shell' ? 'fa-terminal' : (cat === 'cpanel' ? 'fa-cubes' : 'fa-server');
+            
+            const statClass = getStatusBadgeClass(item.status);
+            const statusDisplay = formatStatusText(item.status);
+            const encodedName = encodeURIComponent(rawNama);
+
+            html += `
+                <tr>
+                    <td style="color: var(--text-dim); font-family: 'JetBrains Mono';">${idx + 1}</td>
+                    <td>
+                        <a href="${safeHref}" target="_blank" rel="noopener noreferrer" style="color:#fff; text-decoration:none; font-family:'JetBrains Mono'; font-weight:500;">
+                            <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:11px; color:var(--primary); margin-right:4px;"></i>
+                            ${escapeHTML(rawNama)}
+                        </a>
+                    </td>
+                    <td><span class="badge ${catClass}"><i class="fa-solid ${catIcon}"></i> ${escapeHTML(item.kategori || 'Umum')}</span></td>
+                    <td><span class="badge ${statClass}">${escapeHTML(statusDisplay)}</span></td>
+                    <td style="color: var(--text-muted); max-width: 250px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
+                        ${escapeHTML(item.catatan || '-')}
+                    </td>
+                    <td style="color: var(--text-dim); font-size: 12px;">${escapeHTML(item.tanggal || '-')}</td>
+                    <td style="text-align: right;">
+                        <button class="copy-btn" onclick="copyToClipboard(decodeURIComponent('${encodedName}'))"><i class="fa-regular fa-copy"></i> Salin URL</button>
+                    </td>
+                </tr>
+            `;
+        });
+
+        html += `</tbody></table></div>`;
+        container.innerHTML = html;
+    }
+}
+
+function copyToClipboard(text) {
+    if (!navigator.clipboard) {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+            document.execCommand('copy');
+            notify('URL berhasil disalin!');
+        } catch (err) {
+            notify('Gagal menyalin URL', 'error');
+        }
+        document.body.removeChild(textarea);
+        return;
+    }
+    navigator.clipboard.writeText(text).then(() => {
+        notify('URL berhasil disalin!');
+    }).catch(() => {
+        notify('Gagal menyalin URL', 'error');
+    });
+}
+
+function notify(msg, type = 'success') {
+    const container = document.getElementById('toast-container');
+    const toast = document.createElement('div');
+    const isError = type === 'error';
+    
+    toast.className = 'toast';
+    if (isError) {
+        toast.style.borderLeftColor = 'var(--danger)';
+    }
+    
+    const icon = isError ? 'fa-circle-exclamation' : 'fa-check-circle';
+    const iconColor = isError ? 'var(--danger)' : 'var(--success)';
+    
+    toast.innerHTML = `<i class="fa-solid ${icon}" style="color:${iconColor};"></i> <span>${escapeHTML(msg)}</span>`;
+    container.appendChild(toast);
+    setTimeout(() => toast.remove(), 3500);
+}
+
+function escapeHTML(str) {
+    return String(str || '').replace(/[&<>'"]/g, 
+        tag => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[tag] || tag)
+    );
+}
+</script>
+
+</body>
+</html>
